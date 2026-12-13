@@ -1,0 +1,56 @@
+### Try it yourself ### Python Crash course ###
+# Date: 12.12.2026
+
+# 7-5. Movie Tickets: A movie theater charges different ticket prices
+# depending on a person’s age. If a person is under the age of 3, the ticket is
+# free; if they are between 3 and 12, the ticket is $10; and if they are over age
+# 12, the ticket is $15. Write a loop in which you ask users their age, and then
+# tell them the cost of their movie ticket.
+
+prompt = " How many ticket do you need?"
+
+no_tickets = 0
+
+no_tickets = input(prompt)
+no_tickets = int(no_tickets)
+
+ages =[]
+age = 0
+total = []
+
+print(f"Please give me the {no_tickets} ages, to calculate your fee:  ")
+no_tickets = no_tickets + 1
+
+while no_tickets >1:
+    
+    if no_tickets >= 0:
+        age = input("Please tell me, What it is the age? ")
+        age = int(age)
+        ages.append(age)
+        no_tickets -=1
+
+print("Perfect your total is:")
+for age_2 in ages:
+    if age_2 < 3: 
+        total.append(0)
+    elif age_2 < 12:
+        total.append(10)
+    elif age_2 > 12:
+        total.append(15)
+print(sum(total))
+
+
+"""while no_tickets == 1:
+    no_tickets -=1
+    print (f"Please tell me you age:  ")
+    age_1 = input()
+
+    if age_1 < 3: 
+        total.append(0)
+    elif age_1 < 12:
+        total.append(10)
+    elif age_1 > 12:
+        total.append(15)
+    print (f"Your total is {total}")
+    
+"""

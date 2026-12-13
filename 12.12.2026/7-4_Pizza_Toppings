@@ -1,0 +1,36 @@
+### Try it yourself ### Python Crash course ###
+# Date: 12.12.2026
+
+# 7-4. Pizza Toppings: Write a loop that prompts the user to enter a series of
+# pizza toppings until they enter a 'quit' value. As they enter each topping,
+# print a message saying you’ll add that topping to their pizza.
+
+from operator import add
+
+
+promp = "Please tell me your pizza toppings"
+promp += "\n(Enter 'quit' to end the program):  "
+
+toppings = []
+topping = ""
+ordering = True
+
+
+while ordering: 
+    topping = input(promp)
+
+    if topping != 'quit':
+        print(f"Perfect, added: {topping}")
+        toppings.append(topping)
+    else:
+        ordering = False
+        if len(toppings) <2:
+            print (f"Your topping is:" )
+            for top in toppings:
+                        print(f" {top.title()}")
+        else:
+            print(f"Your toppings are:" )
+            for top in toppings:
+                 print(f" {top.title()}")
+
+
